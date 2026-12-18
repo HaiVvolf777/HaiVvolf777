@@ -1,32 +1,41 @@
 <h1 align="center">Hi 👋, I'm Haider Ali</h1>
-<h3 align="center">A passionate Web developer from Pakistan</h3>
+<h3 align="center">A full-stack & AI developer from Islamabad, Pakistan</h3>
 
-<img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="" width="400"/>
+<p align="center">I build the systems behind meaningful digital experiences, from full-stack products to AI agents and intelligent automation.</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=haivvolf777&label=Profile%20views&color=0e75b6&style=flat" alt="haivvolf777" /> </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=haivvolf777&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
+- 💼 Software Engineer and AI Ambassador at **[DubiCars](https://www.dubicars.com)**, building for a high-traffic automotive marketplace
 
-- 🌱 I’m currently learning **Ethereum , Solidity , Blockchain**
+- 🌱 I'm currently exploring **AI agent architectures, RAG and AI-first workflows**
 
-- 👨‍💻 All of my projects are available at [https://haivvolf777.github.io/](https://haivvolf777.github.io/)
+- 👨‍💻 See my projects in **[Haider's Verse](https://haider-psi-ecru.vercel.app)**, my walkable 3D portfolio
 
-- 💬 Ask me about **JavaScript, React , Next ,Tailwind , MUI , Bulma , Go , WEB3**
+- 💬 Ask me about **JavaScript, TypeScript, React, Next.js, React Native, Node.js, AI agents and automation**
 
-- 📫 How to reach me **Haiwolf777@gmail.com**
+- 📫 How to reach me **[haiderali7102k@gmail.com](mailto:haiderali7102k@gmail.com)**
 
-- ⚡ Fun fact **I think I am Funny**
+- ⚡ Fun fact **I think I'm funny**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/haider-ali-391868229/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/haider-ali-391868229/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://instagram.com/_hadii.7._" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://instagram.com/_hadii.7._" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/haider---ali"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://instagram.com/_hadii.7._"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://bulma.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/gilbarbara/logos/804dc257b59e144eaca5bc6ffd16949752c6f789/logos/bulma.svg" alt="bulma" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cvue%2Cangular%2Celectron%2Ctailwind%2Cnodejs%2Cexpressjs%2Cpython%2Cfastapi%2Cprisma%2Cpostgres%2Cmongodb%2Cmysql%2Credis%2Csupabase%2Caws%2Cgcp%2Cdocker%2Cgithubactions%2Ccloudflare%2Cgit%2Cpostman%2Clinux&perline=13&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cvue%2Cangular%2Celectron%2Ctailwind%2Cnodejs%2Cexpressjs%2Cpython%2Cfastapi%2Cprisma%2Cpostgres%2Cmongodb%2Cmysql%2Credis%2Csupabase%2Caws%2Cgcp%2Cdocker%2Cgithubactions%2Ccloudflare%2Cgit%2Cpostman%2Clinux&perline=13&theme=light" alt="JavaScript, TypeScript, React, Next.js, Vue, Angular, Electron, Tailwind CSS, Node.js, Express, Python, FastAPI, Prisma, PostgreSQL, MongoDB, MySQL, Redis, Supabase, AWS, Google Cloud, Docker, GitHub Actions, Cloudflare, Git, Postman, Linux" />
+</picture>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=haivvolf777&show_icons=true&locale=en&layout=compact" alt="haivvolf777" /></p>
+<p align="left">Also: React Native, AI agents, RAG pipelines, prompt engineering, n8n and Make.com.</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=haivvolf777&show_icons=true&locale=en" alt="haivvolf777" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=haivvolf777&" alt="haivvolf777" /></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=haivvolf777&hide_border=true&background=00000000&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=f0f6fc&sideLabels=9198a1&dates=9198a1&stroke=3d444d" />
+  <img src="https://streak-stats.demolab.com/?user=haivvolf777&hide_border=true&background=00000000&ring=1f2328&fire=1f2328&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=59636e&dates=59636e&stroke=d1d9e0" alt="GitHub contribution streak" />
+</picture>
+</p>
